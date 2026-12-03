@@ -209,8 +209,4 @@
 ## Built and maintained by <b>vertiGO-0628</b>
 </p>
 
-
-
-
-
-
+[![vertigo0628's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=vertigo0628&year=2026)](https://gitshine.com/wrapped/vertigo0628)
